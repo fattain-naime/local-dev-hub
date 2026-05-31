@@ -1,4 +1,6 @@
 # 🚀 Premium Local Host Developer Dashboard (Laragon / XAMPP)
+<img width="1300" height="852" alt="Screenshot 2026-05-31 133757" src="https://github.com/user-attachments/assets/dc799b52-9a55-4327-bd95-f69846614626" />
+
 
 A premium, highly interactive, and beautiful single-file **Localhost Developer Dashboard** designed to replace the standard, boring default index pages of local server suites like Laragon and XAMPP.
 
